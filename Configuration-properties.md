@@ -1,5 +1,6 @@
 # Configuration properties
 File name: pr-bitcoin.properties
+Property construction is: <module name>.<property name> = <value>
 
 ## Modules configuration
 ### projewski-exchange-binance
